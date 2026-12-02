@@ -127,7 +127,7 @@ jobs:
       - name: Install the necessary ansible collections
         run: |
           ansible-galaxy collection install git+https://github.com/cowdogmoo/workstation.git,c419331cee093c389737800069c642d9a00e17a8
-          ansible-galaxy collection install git+https://github.com/grafana/grafana-ansible-collection.git,a7e5dceeec8faacf3f1e0263aaeb9c823e3c0555
+          ansible-galaxy collection install git+https://github.com/grafana/grafana-ansible-collection.git,e312340e870ad9384e6bc2d89022afcafd9a2fdd
 
       - name: Install the dotfiles
         env:
