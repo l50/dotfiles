@@ -49,7 +49,7 @@ jobs:
       # Pinned to a commit rather than main: an unrelated merge upstream would otherwise
       # turn this workflow red with no change on our side. Renovate bumps the digests.
       - name: Install workstation collection
-        run: ansible-galaxy collection install git+https://github.com/cowdogmoo/workstation.git,7a80280b2206037cd363dfd6e92f14de9b8af5e1
+        run: ansible-galaxy collection install git+https://github.com/cowdogmoo/workstation.git,3fb0d03a43a9316f5b8c789e0a64b3f669718c47
 
       - name: Install the dotfiles
         run: |
@@ -126,7 +126,7 @@ jobs:
       # turn this workflow red with no change on our side. Renovate bumps the digests.
       - name: Install the necessary ansible collections
         run: |
-          ansible-galaxy collection install git+https://github.com/cowdogmoo/workstation.git,7a80280b2206037cd363dfd6e92f14de9b8af5e1
+          ansible-galaxy collection install git+https://github.com/cowdogmoo/workstation.git,3fb0d03a43a9316f5b8c789e0a64b3f669718c47
           ansible-galaxy collection install git+https://github.com/grafana/grafana-ansible-collection.git,e312340e870ad9384e6bc2d89022afcafd9a2fdd
 
       - name: Install the dotfiles
